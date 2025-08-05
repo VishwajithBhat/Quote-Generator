@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Playfair", serif;
+    background-color: #bbc6fa;
+    color: #333;
+}
+
+.container {
+    width: 700px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.15);
+}
+h1 {
+    font-weight: 700;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-decoration: underline  #4a90e2 2px solid;
+
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+#author {
+    margin-top: 15px;
+    transform: translate(30%, 0%);
+}
+button {
+    background-color: #4a90e2;
+    width: 170px;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+button:hover {
+    background-color: #275c89;
+    transition: background-color 0.3s ease-in-out;
+}
+#new-quote {
+    margin-right: 10px;
+    background-color: #fff;
+    color: #4a90e2;
+    border: 2px solid #4a90e2;
+}
+#new-quote:hover {
+    background-color: #ccc;
+    transition: all 0.3s ease-in-out;
+}
+
+img {
+    width: 50px;
+    height: 50px;
+}
+
